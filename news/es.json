@@ -1,9 +1,15 @@
 {
   "schemaVersion": 1,
   "locale": "es",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-06",
   "articles": [],
   "posts": [
+    {
+      "id": "mediabloom-gamebox-4-2-1",
+      "title": "MediaBloom × GameBox: tu música en partida 🎧",
+      "text": "Baja el volumen de la música sin bajarle al juego. En BloomBox 4.2.1, abre Música en GameBox para ver qué está sonando y ajustar el volumen de la app compatible. El minirreproductor también está en el tema Switch y solo muestra las apps de música que tienes instaladas en BloomBox.\n\nSi aún no tienes MediaBloom, el panel Música te lleva a su descarga.",
+      "media": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/news/images/mediabloom-gamebox.jpg"
+    },
     {
       "id": "bloombox-4-0-0-stable",
       "title": "BloomBox 4.0 · ¡Una nueva generación! 🌸",

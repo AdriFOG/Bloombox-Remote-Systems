@@ -1,9 +1,15 @@
 {
   "schemaVersion": 1,
   "locale": "en",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-06",
   "articles": [],
   "posts": [
+    {
+      "id": "mediabloom-gamebox-4-2-1",
+      "title": "MediaBloom × GameBox: music while you play 🎧",
+      "text": "Turn down the music without turning down the game. In BloomBox 4.2.1, open Music in GameBox to see what’s playing and adjust the volume of the supported music app. The mini-player is also available in the Switch theme and only shows music apps you’ve installed in BloomBox.\n\nIf you don’t have MediaBloom yet, the Music panel takes you to its download.",
+      "media": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/news/images/mediabloom-gamebox.jpg"
+    },
     {
       "id": "bloombox-4-0-0-stable",
       "title": "BloomBox 4.0 · A new generation! 🌸",
