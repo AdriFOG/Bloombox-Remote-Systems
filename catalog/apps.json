@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogID": "bloombox.official-community.apps",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-07",
   "purpose": "Community app listings. App binaries remain hosted by their verified original publishers.",
   "apps": [
     {
@@ -157,6 +157,44 @@
       ],
       "descriptionEn": "Modified Spotify client for iOS with additional playback and lyrics options. Not an official Spotify app; some features depend on Spotify's servers.",
       "notesEn": "Regular (non-patched) IPA, which its distributor says is compatible with SideStore. Hosted on estrogencat's original release with a GitHub-published SHA-256. Installation and playback as a shared BloomBox/MediaBloom guest have not been tested. The modified binary has not undergone a full security audit."
+    },
+    {
+      "id": "apolo-music",
+      "name": "Apolo Music",
+      "creator": "RicardoSync / Software Escobedo",
+      "category": "apps",
+      "description": "Reproductor musical de Software Escobedo con una interfaz inspirada en Apple Music. No es una app oficial de Apple.",
+      "officialWebsite": "https://github.com/RicardoSync/Apolo-Music",
+      "officialReleases": "https://github.com/RicardoSync/Apolo-Music/releases/tag/v1.0.5",
+      "releaseSource": {
+        "type": "github-releases",
+        "owner": "RicardoSync",
+        "repo": "Apolo-Music",
+        "assetFileName": "apolo-music-v1.0.5.ipa"
+      },
+      "currentOfficialRelease": "1.0.5",
+      "directDownloadURL": "https://github.com/RicardoSync/Apolo-Music/releases/download/v1.0.5/apolo-music-v1.0.5.ipa",
+      "fileName": "apolo-music-v1.0.5.ipa",
+      "sha256": "a0ae85abb9f7bcb298acf9e538399a9cf72ad66cbf25ffa494af3bf97f6a02e8",
+      "releaseResolution": "verified-upstream-asset",
+      "installMode": "guest",
+      "sourceVerified": true,
+      "featured": false,
+      "useAtOwnRisk": true,
+      "installsInsideBloomBox": "not-tested",
+      "bundleID": "mx.com.softwarescobedo.apolo",
+      "aliases": [
+        "Apolo",
+        "Apolo Music",
+        "Apolo Music iOS"
+      ],
+      "notes": "La IPA original de RicardoSync requiere iOS 15 o posterior. El SHA-256 fue cotejado con el release oficial. No se ha probado su compatibilidad como app invitada de BloomBox.",
+      "warnings": [
+        "La instalación y la reproducción dentro de BloomBox aún no se han probado.",
+        "Se verificaron el origen y la integridad, no se realizó una auditoría completa del binario."
+      ],
+      "descriptionEn": "Music player by Software Escobedo with an Apple Music-inspired interface. Not an official Apple app.",
+      "notesEn": "The original IPA from RicardoSync requires iOS 15 or later. Its SHA-256 was checked against the official release. Compatibility as a BloomBox guest has not been tested."
     },
     {
       "id": "spotube-ios",
