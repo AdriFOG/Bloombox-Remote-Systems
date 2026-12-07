@@ -7,6 +7,7 @@
     {
       "id": "apolo-music",
       "name": "Apolo Music",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/apolo-music.png",
       "creator": "RicardoSync / Software Escobedo",
       "category": "apps",
       "description": "Reproductor musical de Software Escobedo con una interfaz inspirada en Apple Music. No es una app oficial de Apple.",
