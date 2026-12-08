@@ -45,6 +45,7 @@
     },
     {
       "id": "nikaview",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/nikaview.png",
       "name": "NikaView (Takopi Explorer)",
       "creator": "adri23rep-stack / NikaView contributors",
       "category": "tools",
@@ -83,6 +84,7 @@
     },
     {
       "id": "youtube-plus-mrdrvt99",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/youtube-plus-mrdrvt99.png",
       "name": "YouTube Plus (YouProEXTRA)",
       "creator": "mrdrvt99 (IPA) / itzzace (patch) / dayanch96 (tweak)",
       "category": "apps",
@@ -122,6 +124,7 @@
     },
     {
       "id": "ytmusicultimate-mrdrvt99",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/ytmusicultimate-mrdrvt99.png",
       "name": "YTMusicUltimate",
       "creator": "mrdrvt99 (fork y compilación) / dayanch96 (tweak original)",
       "category": "apps",
@@ -160,6 +163,7 @@
     },
     {
       "id": "eeveespotify-reincarnated",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/eeveespotify-reincarnated.png",
       "name": "EeveeSpotify (Reincarnated)",
       "creator": "jaydenjcpy / faroukbmiled (tweak) / estrogencat (IPA)",
       "category": "apps",
@@ -199,6 +203,7 @@
     },
     {
       "id": "spotube-ios",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/spotube-ios.png",
       "name": "Spotube",
       "creator": "team-spotube / Spotube contributors",
       "category": "apps",
@@ -236,6 +241,7 @@
     },
     {
       "id": "dolphinios-public-beta",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/dolphinios-public-beta.png",
       "name": "DolphiniOS (Public Beta)",
       "creator": "OatmealDome / DolphiniOS contributors",
       "category": "emulation",
@@ -281,6 +287,7 @@
     },
     {
       "id": "melonx",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/melonx.png",
       "name": "MeloNX",
       "creator": "Stossy11 / MeloNX contributors",
       "category": "emulation",
@@ -317,6 +324,7 @@
     },
     {
       "id": "melocafe",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/melocafe.png",
       "name": "MeloCafe",
       "creator": "Stossy11 / MeloCafe contributors",
       "category": "emulation",
@@ -360,6 +368,7 @@
     },
     {
       "id": "delta",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/delta.png",
       "name": "Delta",
       "creator": "Riley Testut / Delta contributors",
       "category": "emulation",
@@ -379,6 +388,7 @@
     },
     {
       "id": "utm-se",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/utm-se.png",
       "name": "UTM SE",
       "creator": "UTM / UTM contributors",
       "category": "utilities",
@@ -400,6 +410,7 @@
     },
     {
       "id": "stikdebug",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/stikdebug.png",
       "name": "StikDebug",
       "creator": "StikDebug contributors",
       "category": "tools",
@@ -421,6 +432,7 @@
     },
     {
       "id": "madeira",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/madeira.png",
       "name": "Madeira",
       "creator": "willfaust / Madeira contributors",
       "category": "emulation",
@@ -460,6 +472,7 @@
     },
     {
       "id": "galaxypad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/galaxypad.png",
       "name": "GalaxyPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -492,6 +505,7 @@
     },
     {
       "id": "kartpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/kartpad.png",
       "name": "KartPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -524,6 +538,7 @@
     },
     {
       "id": "kartpad-legacy-0713",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/kartpad-legacy-0713.png",
       "name": "KartPad — IPA instalable (0.7.13)",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -558,6 +573,7 @@
     },
     {
       "id": "bluewake",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/bluewake.png",
       "name": "BlueWake",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -590,6 +606,7 @@
     },
     {
       "id": "sunpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/sunpad.png",
       "name": "SunPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -622,6 +639,7 @@
     },
     {
       "id": "meleepad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/meleepad.png",
       "name": "MeleePad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -654,6 +672,7 @@
     },
     {
       "id": "goldenpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/goldenpad.png",
       "name": "GoldenPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -686,6 +705,7 @@
     },
     {
       "id": "harkinianpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/harkinianpad.png",
       "name": "HarkinianPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -718,6 +738,7 @@
     },
     {
       "id": "maskpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/maskpad.png",
       "name": "MaskPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -750,6 +771,7 @@
     },
     {
       "id": "paperpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/paperpad.png",
       "name": "PaperPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -782,6 +804,7 @@
     },
     {
       "id": "bellpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/bellpad.png",
       "name": "BellPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -814,6 +837,7 @@
     },
     {
       "id": "starshippad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/starshippad.png",
       "name": "StarshipPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -846,6 +870,7 @@
     },
     {
       "id": "spaghettipad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/spaghettipad.png",
       "name": "SpaghettiPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -878,6 +903,7 @@
     },
     {
       "id": "ctrpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/ctrpad.png",
       "name": "CTRPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -910,6 +936,7 @@
     },
     {
       "id": "ballpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/ballpad.png",
       "name": "BallPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -942,6 +969,7 @@
     },
     {
       "id": "brawlerpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/brawlerpad.png",
       "name": "BrawlerPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -974,6 +1002,7 @@
     },
     {
       "id": "barrelpad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/barrelpad.png",
       "name": "BarrelPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -1006,6 +1035,7 @@
     },
     {
       "id": "f0x",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/f0x.png",
       "name": "F0X",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -1038,6 +1068,7 @@
     },
     {
       "id": "halopad",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/halopad.png",
       "name": "HaloPad",
       "creator": "Chris Sotraidis y colaboradores del port",
       "category": "ports",
@@ -1070,6 +1101,7 @@
     },
     {
       "id": "vita3kios",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/vita3kios.png",
       "name": "Vita3KiOS",
       "creator": "oledz-i / Vita3K contributors",
       "category": "emulation",
@@ -1115,6 +1147,7 @@
     },
     {
       "id": "gta5-ios-five-star-port",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/gta5-ios-five-star-port.png",
       "name": "GTA V Port (5★ Port)",
       "creator": "kevinerikjs / Five Star Port contributors",
       "category": "ports",
@@ -1155,6 +1188,7 @@
     },
     {
       "id": "lemonx-binaries",
+      "appIconURL": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/catalog/icons/lemonx-binaries.png",
       "name": "LemoNX (Binaries)",
       "creator": "LTChipotle (página de compilaciones)",
       "category": "emulation",
