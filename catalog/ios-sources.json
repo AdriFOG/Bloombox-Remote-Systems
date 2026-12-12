@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-12",
+  "purpose": "Remotely managed AltStore/SideStore-compatible sources for BloomBox's Sources tab. Listings are not endorsed, audited, or rehosted by BloomBox.",
+  "sources": [
+    {
+      "id": "accretion",
+      "name": "Accretion",
+      "sourceURL": "https://getaccretion.app/source.json",
+      "curatedAlternativeURL": "https://getaccretion.app/curated.json",
+      "website": "https://getaccretion.app/",
+      "format": "altstore",
+      "enabled": true,
+      "sourceTrust": "third-party-unreviewed",
+      "requiresUserConfirmation": true,
+      "description": "Catálogo externo de apps iOS. Cada IPA permanece alojada por su proveedor; BloomBox no valida estos binarios.",
+      "descriptionEn": "External iOS app catalog. IPAs remain hosted by their respective providers; BloomBox does not audit these binaries."
+    }
+  ]
+}
