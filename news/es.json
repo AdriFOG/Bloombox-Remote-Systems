@@ -1,9 +1,15 @@
 {
   "schemaVersion": 1,
   "locale": "es",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-12",
   "articles": [],
   "posts": [
+    {
+      "id": "bloombox-4-2-4-stable",
+      "title": "BloomBox 4.2.4 · Apps especiales, tweaks y almacenamiento 🛠️",
+      "text": "¡BloomBox 4.2.4 ya está disponible! Accede a los ajustes especiales de SideStore y Husk, administra tus tweaks desde «Mis tweaks» y entra a TweakStore directamente desde Noticias. Ahora encontrarás el almacenamiento en Ajustes y podrás borrar los datos y caché de una app con confirmación, sin eliminar su IPA ni los datos compartidos.\n\nGameBox también corrige la orientación al regresar de juegos verticales. Además, llegan mejoras a la tarjeta de cuenta RGB, información de versión y fecha de lanzamiento, y correcciones de estabilidad. Disponible en GitHub Releases.",
+      "media": ""
+    },
     {
       "id": "mediabloom-gamebox-4-2-1",
       "title": "MediaBloom × GameBox: tu música en partida 🎧",
