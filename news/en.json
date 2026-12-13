@@ -1,9 +1,15 @@
 {
   "schemaVersion": 1,
   "locale": "en",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-12",
   "articles": [],
   "posts": [
+    {
+      "id": "bloombox-4-2-4-stable",
+      "title": "BloomBox 4.2.4 · Special apps, tweaks and storage 🛠️",
+      "text": "BloomBox 4.2.4 is here! Open special settings for SideStore and Husk, manage installed tweaks in My Tweaks, and jump straight to TweakStore from News. Storage details now live in Settings, and you can erase an app's data and cache with confirmation while keeping its IPA and shared data intact.\n\nGameBox also fixes orientation when returning from portrait-mode games. This release includes a refreshed RGB account card, version and release date information, and stability fixes. Available on GitHub Releases.",
+      "media": ""
+    },
     {
       "id": "mediabloom-gamebox-4-2-1",
       "title": "MediaBloom × GameBox: music while you play 🎧",
