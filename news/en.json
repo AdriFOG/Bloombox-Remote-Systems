@@ -5,6 +5,12 @@
   "articles": [],
   "posts": [
     {
+      "id": "bloombox-minimal-announcement",
+      "title": "Minimal · Meet BloomBox's new interface ✨",
+      "text": "Introducing Minimal, the new main interface we're preparing for BloomBox. Cleaner, smoother, and completely refreshed with rounded cards, simple navigation, and a Dock featuring a centered + button for quick access to your favorite features.\n\nHere's your first look, featuring real screenshots of Home and the App Store in dark mode! We're still polishing the details to bring you the best possible BloomBox experience.",
+      "media": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/news/images/minimal-banner.jpg"
+    },
+    {
       "id": "bloombox-4-2-4-stable",
       "title": "BloomBox 4.2.4 · Special apps, tweaks and storage 🛠️",
       "text": "BloomBox 4.2.4 is here! Open special settings for SideStore and Husk, manage installed tweaks in My Tweaks, and jump straight to TweakStore from News. Storage details now live in Settings, and you can erase an app's data and cache with confirmation while keeping its IPA and shared data intact.\n\nGameBox also fixes orientation when returning from portrait-mode games. This release includes a refreshed RGB account card, version and release date information, and stability fixes. Available on GitHub Releases.",
