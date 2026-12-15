@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogID": "bloombox.official-community.apps",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-15",
   "purpose": "Community app listings. App binaries remain hosted by their verified original publishers.",
   "apps": [
     {
@@ -1215,6 +1215,51 @@
       ],
       "descriptionEn": "LemoNX builds for iOS. Visit the project's site for installation instructions and available versions; a specific IPA has not been verified.",
       "notesEn": "External listing requested for the BloomBox App Store. Codeberg could not be reached from the verification environment, so no IPA filename, version, or SHA-256 was confirmed. BloomBox only opens the developer's site and does not try an automatic download or installation."
+    },
+    {
+      "id": "andarium-kernarium",
+      "name": "Andarium (Kernarium)",
+      "appIconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
+      "creator": "imxieyi / Kernarium contributors",
+      "category": "emulation",
+      "description": "Ejecuta Android en iPhone y iPad mediante el motor Kernarium, que utiliza un kernel Linux real. Incluye perfiles independientes, gráficos acelerados por Metal y JIT opcional.",
+      "officialWebsite": "https://github.com/imxieyi/Kernarium",
+      "officialReleases": "https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.3",
+      "releaseSource": {
+        "type": "github-releases",
+        "owner": "imxieyi",
+        "repo": "Kernarium",
+        "assetFileName": "Andarium-1.3-20.ipa"
+      },
+      "currentOfficialRelease": "1.3",
+      "directDownloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+      "fileName": "Andarium-1.3-20.ipa",
+      "sha256": "d0dfe93f82909da7b3f108f9f07d0291e7c38641b8fa7be595ee626ca5663b0e",
+      "releaseResolution": "verified-github-release-asset-digest-only",
+      "installMode": "external",
+      "sourceVerified": true,
+      "featured": false,
+      "useAtOwnRisk": true,
+      "installsInsideBloomBox": "not-tested",
+      "bundleID": "com.imxieyi.andarium",
+      "aliases": [
+        "Andarium",
+        "Kernarium",
+        "Android on iOS"
+      ],
+      "jit": {
+        "externalHelper": "StikDebug",
+        "scriptStatus": "upstream-universal-script",
+        "bloomboxTested": false
+      },
+      "notes": "La IPA oficial 1.3 (build 20, ~1.27 GB) requiere iOS 26 o posterior y una instalación firmada en iOS con AltStore o SideStore. JIT es opcional y experimental; la memoria disponible depende de que el instalador conserve la capacidad Increased Memory Limit. El motor Kernarium genérico todavía no tiene una app publicada. No se ha probado Andarium como invitada de BloomBox, por lo que esta ficha abre la descarga oficial y no inicia una instalación interna.",
+      "warnings": [
+        "Solo instalación externa. La ejecución de Andarium dentro de BloomBox y sus requisitos de memoria/JIT aún no están verificados.",
+        "Archivo grande (~1.27 GB). Con una cuenta gratuita la app requiere renovación periódica; SideStore puede no conservar Increased Memory Limit de forma predeterminada.",
+        "Se verificó la procedencia de la IPA y el SHA-256 anunciado por la API de GitHub; no se descargó ni auditó completamente el binario."
+      ],
+      "descriptionEn": "Run Android on iPhone and iPad using the Kernarium runtime and a real Linux kernel, with separate profiles, Metal-accelerated graphics and optional JIT.",
+      "notesEn": "The official 1.3 IPA (build 20, ~1.27 GB) requires iOS 26 or later and sideloading with AltStore or SideStore. JIT is optional and experimental; available RAM depends on retaining the Increased Memory Limit capability. The generic Kernarium app is not released yet. BloomBox guest compatibility is untested, so this listing links to the official download for external installation."
     }
   ],
   "safety": "Curated app listings point to official upstream publishers. Native IPA files execute code; no automatic installs without an HTTPS original release asset, SHA-256, user consent, and verified guest-app installer capability.",
