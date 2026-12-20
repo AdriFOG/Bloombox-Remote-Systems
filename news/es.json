@@ -1,9 +1,15 @@
 {
   "schemaVersion": 1,
   "locale": "es",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-20",
   "articles": [],
   "posts": [
+    {
+      "id": "bloombox-5-0-stable",
+      "title": "BloomBox 5.0 · Una nueva generación 🌸",
+      "text": "¡BloomBox 5.0 ya está aquí! Descubre una apariencia renovada con Minimal, fondos dinámicos y BloomNotch, junto con nuevas opciones de privacidad y seguridad. ContainerGuard refuerza el aislamiento de las aplicaciones y BloomDownload facilita las descargas simultáneas. Disfruta una experiencia más personal, fluida y segura.",
+      "media": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/news/images/bloombox-5-0-banner.png"
+    },
     {
       "id": "bloombox-minimal-announcement",
       "title": "Minimal · Conoce la nueva interfaz de BloomBox ✨",
