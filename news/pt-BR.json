@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "updatedAt": "2026-12-20",
+  "articles": [],
+  "posts": [
+    {
+      "id": "bloombox-5-0-stable",
+      "title": "BloomBox 5.0 · Uma nova geração 🌸",
+      "text": "O BloomBox 5.0 chegou! Descubra um visual renovado com a interface Minimal, papéis de parede dinâmicos e novas opções de privacidade e segurança. O ContainerGuard reforça o isolamento dos apps, e o BloomDownload facilita downloads simultâneos. Aproveite uma experiência mais pessoal, fluida e segura.",
+      "media": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/news/images/bloombox-5-0-banner.png"
+    },
+    {
+      "id": "bloombox-minimal-announcement",
+      "title": "Minimal · Conheça a nova interface do BloomBox ✨",
+      "text": "Apresentamos a Minimal, a nova interface principal do BloomBox. Ela está mais limpa e fluida, com cartões arredondados, navegação simples e um Dock com botão + central para acessar seus recursos favoritos.\n\nConfira as primeiras capturas reais da tela de início e da App Store no modo escuro. Continuamos ajustando os detalhes para melhorar a experiência no BloomBox.",
+      "media": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/news/images/minimal-banner.jpg"
+    },
+    {
+      "id": "bloombox-4-2-4-stable",
+      "title": "BloomBox 4.2.4 · Apps especiais, tweaks e armazenamento 🛠️",
+      "text": "O BloomBox 4.2.4 já está disponível! Abra os ajustes especiais do SideStore e do Husk, gerencie seus tweaks em Meus tweaks e acesse a TweakStore direto pelas Novidades. Os detalhes de armazenamento ficam nos Ajustes, e você pode apagar os dados e o cache de um app com confirmação, sem remover o IPA nem os dados compartilhados.\n\nO GameBox também corrige a orientação ao voltar de jogos no modo retrato. A versão traz ainda um cartão de conta RGB renovado, informações de versão e data de lançamento e melhorias de estabilidade. Disponível no GitHub Releases.",
+      "media": ""
+    },
+    {
+      "id": "mediabloom-gamebox-4-2-1",
+      "title": "MediaBloom × GameBox: sua música durante o jogo 🎧",
+      "text": "Abaixe o volume da música sem diminuir o som do jogo. No BloomBox 4.2.1, abra Música no GameBox para ver o que está tocando e ajustar o volume de um app compatível. O minirreprodutor também está no tema Switch e só mostra os apps de música que você tem instalados no BloomBox.\n\nSe você ainda não tem o MediaBloom, o painel Música leva você à página de download.",
+      "media": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/news/images/mediabloom-gamebox.jpg"
+    },
+    {
+      "id": "bloombox-4-0-0-stable",
+      "title": "BloomBox 4.0 · Uma nova geração! 🌸",
+      "text": "O BloomBox 4.0 estável chegou! Explore a galeria de temas do GameBox, a tela inicial Switch HOME e a navegação por controle. Aproveite os Ajustes translúcidos com sua foto de perfil e créditos RGB, o seletor de interfaces renovado e a central de atualizações com os canais Stable, Beta e Nightly. A versão também inclui uma configuração inicial interativa, a Central de Aprendizado, o BloomBox Inspector e melhorias de estabilidade. Disponível no GitHub Releases. Obrigado por acompanhar as versões beta.",
+      "media": ""
+    }
+  ]
+}

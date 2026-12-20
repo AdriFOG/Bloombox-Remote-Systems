@@ -3,11 +3,13 @@
   "defaultLocale": "en",
   "supportedLocales": [
     "es",
-    "en"
+    "en",
+    "pt-BR"
   ],
   "feeds": {
     "es": "news/es.json",
-    "en": "news/en.json"
+    "en": "news/en.json",
+    "pt-BR": "news/pt-BR.json"
   },
   "fallbackLocale": "en"
 }
