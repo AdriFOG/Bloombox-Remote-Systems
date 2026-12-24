@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-24",
   "purpose": "Remotely managed AltStore/SideStore-compatible sources for BloomBox's Sources tab. Listings are not endorsed, audited, or rehosted by BloomBox.",
   "sources": [
     {
@@ -15,6 +15,90 @@
       "requiresUserConfirmation": true,
       "description": "Catálogo externo de apps iOS. Cada IPA permanece alojada por su proveedor; BloomBox no valida estos binarios.",
       "descriptionEn": "External iOS app catalog. IPAs remain hosted by their respective providers; BloomBox does not audit these binaries."
+    },
+    {
+      "id": "g201-ipa",
+      "name": "G201 · IPA Store",
+      "sourceURL": "https://ipa.g201.com/data/source.json",
+      "website": "https://ipa.g201.com/",
+      "format": "altstore",
+      "enabled": true,
+      "sourceTrust": "third-party-unreviewed",
+      "requiresUserConfirmation": true,
+      "description": "Catálogo externo con múltiples versiones; comprueba plataforma y procedencia.",
+      "descriptionEn": "External catalog with multiple versions; check platform and publisher."
+    },
+    {
+      "id": "kevin-github-sideload",
+      "name": "Kevin's GitHub Sideload Source",
+      "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
+      "website": "https://kb01111.github.io/Sideload-Sources/",
+      "format": "altstore",
+      "enabled": true,
+      "sourceTrust": "third-party-unreviewed",
+      "requiresUserConfirmation": true,
+      "description": "Catálogo externo con enlaces a releases de GitHub; paquetes sin revisar.",
+      "descriptionEn": "External catalog linking to GitHub releases; packages are unreviewed."
+    },
+    {
+      "id": "burrito-altstore",
+      "name": "Burrito's AltStore",
+      "sourceURL": "https://website.burrito.software/altstore/channels/burritosource.json",
+      "website": "https://website.burrito.software/altstore/",
+      "format": "altstore",
+      "enabled": true,
+      "sourceTrust": "third-party-unreviewed",
+      "requiresUserConfirmation": true,
+      "description": "Catálogo externo histórico; versiones antiguas y compatibilidad no confirmada.",
+      "descriptionEn": "Historical external catalog; older versions and unconfirmed compatibility."
+    },
+    {
+      "id": "apptesters",
+      "name": "AppTesters IPA Repo",
+      "sourceURL": "https://repository.apptesters.org/",
+      "website": "https://apptesters.org/",
+      "format": "altstore",
+      "enabled": true,
+      "sourceTrust": "third-party-unreviewed",
+      "requiresUserConfirmation": true,
+      "description": "Catálogo externo de gran tamaño con paquetes de terceros; sin revisión ni garantía de compatibilidad.",
+      "descriptionEn": "Large external catalog with third-party packages; unreviewed and compatibility not guaranteed."
+    },
+    {
+      "id": "cypwn",
+      "name": "CyPwn IPA Library",
+      "sourceURL": "https://ipa.cypwn.xyz/cypwn.json",
+      "website": "https://ipa.cypwn.xyz/",
+      "format": "altstore",
+      "enabled": true,
+      "sourceTrust": "third-party-unreviewed",
+      "requiresUserConfirmation": true,
+      "description": "Catálogo externo con versiones repetidas y paquetes de terceros; sin revisar.",
+      "descriptionEn": "External catalog with repeated versions and unreviewed third-party packages."
+    },
+    {
+      "id": "quantum-source",
+      "name": "Quantum Source",
+      "sourceURL": "https://quarksources.github.io/dist/quantumsource.min.json",
+      "website": "https://quarksources.github.io/",
+      "format": "altstore",
+      "enabled": true,
+      "sourceTrust": "third-party-unreviewed",
+      "requiresUserConfirmation": true,
+      "description": "Catálogo externo con historial y hashes de versiones; la huella no acredita seguridad.",
+      "descriptionEn": "External catalog with version history and checksums; checksums do not establish safety."
+    },
+    {
+      "id": "neoncat-og",
+      "name": "Neoncat-OG IPA Library",
+      "sourceURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps.json",
+      "website": "https://github.com/Neoncat-OG/TrollStore-IPAs",
+      "format": "altstore",
+      "enabled": true,
+      "sourceTrust": "third-party-unreviewed",
+      "requiresUserConfirmation": true,
+      "description": "Catálogo externo de paquetes para TrollStore; compatibilidad con BloomBox no confirmada.",
+      "descriptionEn": "External catalog of TrollStore packages; BloomBox compatibility is unconfirmed."
     }
   ]
 }
