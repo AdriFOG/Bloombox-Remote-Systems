@@ -1,9 +1,15 @@
 {
   "schemaVersion": 1,
   "locale": "en",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-25",
   "articles": [],
   "posts": [
+    {
+      "id": "bloombox-5-1-stable",
+      "title": "BloomBox 5.1 · Smoother. More personal. More reliable. 🌸",
+      "text": "BloomBox 5.1 is now available! Enjoy smoother animations in Minimal, more customization options, improved privacy and security, and better recovery from connection and sign-in errors. Choose your own desktop and make it yours. Available in English, Spanish and Brazilian Portuguese.",
+      "media": "https://raw.githubusercontent.com/AdriFOG/Bloombox-Remote-Systems/main/news/images/bloombox-5-1-banner-en.jpg"
+    },
     {
       "id": "bloombox-5-0-stable",
       "title": "BloomBox 5.0 · A new generation 🌸",
